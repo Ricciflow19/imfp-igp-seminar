@@ -108,5 +108,15 @@
     "website": "https://yaxiongliu23.github.io/",
     "title": "The inverse Monge--Ampère flow on klt Fano varieties",
     "abstract": "On smooth Fano manifolds, Collins--Hisamoto--Takahashi studied the inverse MA flow, which is the gradient flow of Ding functional, and proved the long-time existence and convergence. We develop the inverse MA flow on a klt Fano variety. By establishing the uniform estimates of the flow, we prove the long-time existence of the flow on a klt Fano variety. Uniqueness and convergence are established using the Mayer–Streets theory of negative gradient flows. This is a joint work with Jianchun Chu and Tamas Darvas."
+  },
+  {
+    "issueNumber": 17,
+    "issueUrl": "https://github.com/Ricciflow19/imfp-igp-seminar/issues/17",
+    "date": "December 24, 2026",
+    "speaker": "Yingdi Qin",
+    "institution": "SIMIS",
+    "website": "",
+    "title": "TBA",
+    "abstract": "TBA"
   }
 ]
