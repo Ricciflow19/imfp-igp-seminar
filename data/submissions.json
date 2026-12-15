@@ -122,11 +122,11 @@
   {
     "issueNumber": 18,
     "issueUrl": "https://github.com/Ricciflow19/imfp-igp-seminar/issues/18",
-    "date": "January 21, 2027",
+    "date": "January 22, 2027",
     "speaker": "Yingdi Qin",
     "institution": "SIMIS",
     "website": "",
-    "title": "An Index Formula for Elliptic Sheaves(This will take place on January 22nd, same time)",
+    "title": "An Index Formula for Elliptic Sheaves",
     "abstract": "Clausen’s notion of an elliptic sheaf captures the analytic nature of elliptic differential operators in categorical and algebraic terms. Formulated using trace-class restriction maps, it provides a framework for studying ellipticity on general locally compact Hausdorff spaces with coefficients in a rigid symmetric monoidal category.\nIn this talk, I will introduce elliptic sheaves and explain how elliptic differential complexes naturally give rise to them. I will discuss their basic properties, particularly their behavior under Verdier duality, and construct a canonical characteristic class of an elliptic sheaf in the cohomology of the dualizing complex. The main result is an index formula asserting that, on a compact Hausdorff space, the integral of this characteristic class equals the Euler characteristic of the sheaf.\nApplied to the complex associated with an elliptic differential operator, this formula expresses the analytic index as the integral of a categorically defined characteristic class, providing a new perspective on classical index theory. Finally, I will discuss a relative version of the index formula in the framework of relatively rigid symmetric monoidal categories."
   }
 ]
