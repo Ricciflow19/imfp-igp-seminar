@@ -66,8 +66,8 @@
     "speaker": "Yiming Zhong",
     "institution": "ShanghaiTech University",
     "website": "",
-    "title": "TBA",
-    "abstract": "TBA"
+    "title": "Commensurability Relations Between Deligne–Mostow–Thurston and Ghazouani–Pirio Monodromy Groups",
+    "abstract": "For suitable cone angles, moduli spaces of flat cone surfaces with fixed linear holonomy carry natural complex hyperbolic structures. Their monodromy groups can be lattices in PU(1,n), as in the classical examples of Deligne and Mostow in genus zero and those of Ghazouani and Pirio in genus one. A natural question is whether lattices arising from these two constructions are commensurable, or equivalently, whether the corresponding complex hyperbolic orbifolds admit a common finite cover.\n\nIn this talk, I will introduce the geometric constructions underlying these two families of monodromy groups and explain how arithmetic and geometric methods can be combined to study their commensurability relations. Yu and Zheng classified the 104 Deligne–Mostow–Thurston lattices up to commensurability. We show that the 16 arithmetic lattices constructed by Ghazouani and Pirio fall into exactly seven of these classes. This is joint work with Chenglong Yu."
   },
   {
     "issueNumber": 12,
@@ -118,15 +118,5 @@
     "website": "",
     "title": "TBA",
     "abstract": "TBA"
-  },
-  {
-    "issueNumber": 18,
-    "issueUrl": "https://github.com/Ricciflow19/imfp-igp-seminar/issues/18",
-    "date": "January 22, 2027",
-    "speaker": "Yingdi Qin",
-    "institution": "SIMIS",
-    "website": "",
-    "title": "An Index Formula for Elliptic Sheaves",
-    "abstract": "Clausen’s notion of an elliptic sheaf captures the analytic nature of elliptic differential operators in categorical and algebraic terms. Formulated using trace-class restriction maps, it provides a framework for studying ellipticity on general locally compact Hausdorff spaces with coefficients in a rigid symmetric monoidal category.\nIn this talk, I will introduce elliptic sheaves and explain how elliptic differential complexes naturally give rise to them. I will discuss their basic properties, particularly their behavior under Verdier duality, and construct a canonical characteristic class of an elliptic sheaf in the cohomology of the dualizing complex. The main result is an index formula asserting that, on a compact Hausdorff space, the integral of this characteristic class equals the Euler characteristic of the sheaf.\nApplied to the complex associated with an elliptic differential operator, this formula expresses the analytic index as the integral of a categorically defined characteristic class, providing a new perspective on classical index theory. Finally, I will discuss a relative version of the index formula in the framework of relatively rigid symmetric monoidal categories."
   }
 ]
